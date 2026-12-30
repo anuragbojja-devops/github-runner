@@ -6,5 +6,8 @@ jobs:
   create_runner:
     runs-on: ubuntu-latest
     steps:
+      - name: Checkout repository code
+        uses: actions/checkout@v7
+        
       - name: show files
-        run: pwd
+        run: ls -l
